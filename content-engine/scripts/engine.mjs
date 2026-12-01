@@ -566,7 +566,7 @@ export function renderArticlePage({ locale, copy, topic, photos, date, config })
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${escapeHtml(copy.title)}｜${escapeHtml(locale === "zh" ? config.siteNameZh : config.siteNameEn)}</title>
     <meta name="description" content="${escapeHtml(copy.metaDescription)}" />
-    <link rel="icon" type="image/png" href="/site-assets/favicon.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/site-assets/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/site-assets/favicon.png"><link rel="icon" type="image/png" sizes="192x192" href="/site-assets/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="canonical" href="${canonical}" />
     <link rel="alternate" hreflang="${s.htmlLang}" href="${canonical}" />
     <link rel="alternate" hreflang="${s.otherLang}" href="${alternate}" />

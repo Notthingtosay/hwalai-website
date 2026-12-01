@@ -640,3 +640,66 @@ html, body {
   transform: translateY(-2px);
   box-shadow: 0 18px 38px rgba(21, 128, 61, 0.45);
 }
+
+/* Service Subpage Featured Guides Strip (Bidirectional Topic Cluster) */
+.hl-subpage-guides {
+  background: #fff;
+  padding: 58px 0;
+  border-top: 1px solid #ece3dd;
+}
+.hl-subpage-guides-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+.hl-subpage-guide-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px;
+  border-radius: 20px;
+  border: 1px solid #e9dfd8;
+  background: #fcfaf8;
+  text-decoration: none;
+  color: #121212;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.hl-subpage-guide-card:hover {
+  transform: translateY(-3px);
+  border-color: #b30f1a;
+  box-shadow: 0 14px 32px rgba(20, 16, 14, 0.08);
+}
+.hl-subpage-guide-card small {
+  display: block;
+  color: #b30f1a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.hl-subpage-guide-card h3 {
+  margin: 8px 0 8px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.38;
+  color: #121212;
+}
+.hl-subpage-guide-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #57534e;
+}
+.hl-subpage-guide-card span {
+  display: inline-flex;
+  margin-top: 14px;
+  color: #b30f1a;
+  font-size: 13.5px;
+  font-weight: 800;
+}
+@media (max-width: 860px) {
+  .hl-subpage-guides-grid {
+    grid-template-columns: 1fr;
+  }
+}

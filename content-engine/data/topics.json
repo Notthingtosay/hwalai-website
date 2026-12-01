@@ -356,7 +356,8 @@
       "operator",
       "rail"
     ],
-    "status": "queued"
+    "status": "published",
+    "publishedAt": "2026-12-01"
   },
   {
     "slug": "automatic-door-service-warning-signs",
@@ -370,7 +371,8 @@
       "repair",
       "operator"
     ],
-    "status": "queued"
+    "status": "published",
+    "publishedAt": "2026-12-01"
   },
   {
     "slug": "automatic-door-rain-wind",
@@ -384,7 +386,8 @@
       "framed-door",
       "commercial"
     ],
-    "status": "queued"
+    "status": "published",
+    "publishedAt": "2026-12-01"
   },
   {
     "slug": "coastal-automatic-door-materials",
@@ -398,7 +401,8 @@
       "glass",
       "maintenance"
     ],
-    "status": "queued"
+    "status": "published",
+    "publishedAt": "2026-12-01"
   },
   {
     "slug": "automatic-door-after-renovation",
@@ -412,7 +416,8 @@
       "repair",
       "rail"
     ],
-    "status": "queued"
+    "status": "published",
+    "publishedAt": "2026-12-01"
   },
   {
     "slug": "automatic-door-enquiry-photos",
@@ -426,7 +431,8 @@
       "operator",
       "installation"
     ],
-    "status": "queued"
+    "status": "published",
+    "publishedAt": "2026-12-01"
   },
   {
     "slug": "automatic-door-repair-video-guide",
@@ -440,7 +446,8 @@
       "operator",
       "sensor"
     ],
-    "status": "queued"
+    "status": "published",
+    "publishedAt": "2026-12-01"
   },
   {
     "slug": "floor-spring-leaking-oil-replacement",

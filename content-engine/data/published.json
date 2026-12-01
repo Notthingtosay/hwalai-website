@@ -306,5 +306,82 @@
     "descriptionZh": "香港安裝自動門、翻新換門機或上門維修的報價受甚麼因素影響？了解門機品牌、玻璃門框、門禁配線、施工時段與發相免費初步評估流程。",
     "descriptionEn": "Learn the six factors shaping automatic door installation, upgrade, and repair costs in Hong Kong — brands, glass retention, access control, hours & free photo quotes.",
     "heroImage": "/guide-assets/images/automatic-door-selection/framed-shopfront.webp"
+  },
+  {
+    "slug": "automatic-door-maintenance-checklist",
+    "publishedAt": "2026-12-01",
+    "categoryZh": "保養與維護",
+    "categoryEn": "Maintenance",
+    "titleZh": "自動門日常保養清單：每月可以自行檢查甚麼？",
+    "titleEn": "Monthly automatic door maintenance checklist",
+    "descriptionZh": "香港商廈、商舖及診所自動門每月自行檢查清單：清潔地面導軌、測試安全感應、留意異響與開關速度，提早預防突發停機。",
+    "descriptionEn": "A 5-minute monthly checklist for Hong Kong shops, offices, and lobbies: clear floor tracks, test safety sensors, listen for wear, and prevent sudden breakdowns.",
+    "heroImage": "/guide-assets/images/automatic-door-selection/operator-and-rail.webp"
+  },
+  {
+    "slug": "automatic-door-service-warning-signs",
+    "publishedAt": "2026-12-01",
+    "categoryZh": "保養與維護",
+    "categoryEn": "Maintenance",
+    "titleZh": "自動門需要保養的七個早期訊號",
+    "titleEn": "Seven early signs an automatic door needs attention",
+    "descriptionZh": "自動門未完全停機前通常已有先兆：異響、開關變慢、感應遲鈍、關唔貼、頻繁重開與晃動。認識七個早期訊號，提早處理省下大修費。",
+    "descriptionEn": "Catch automatic door faults before a full breakdown: unusual noise, vibration, slow response, gaps when closed, slamming, ghost opening, and frequent resets.",
+    "heroImage": "/guide-assets/images/automatic-door-selection/operator-and-rail.webp"
+  },
+  {
+    "slug": "automatic-door-rain-wind",
+    "publishedAt": "2026-12-01",
+    "categoryZh": "環境與耐用",
+    "categoryEn": "Environment & durability",
+    "titleZh": "大風大雨會影響自動門嗎？香港入口設計重點",
+    "titleEn": "How wind and rain affect automatic doors in Hong Kong",
+    "descriptionZh": "香港打風落雨自動門亂開、吹歪門扇或滲水短路？了解防風壓、雨滴誤觸發感應、防水收口與打風前後檢查重點。",
+    "descriptionEn": "Heavy rain triggering ghost openings or typhoon gusts stopping your automatic door from closing? Key waterproofing, wind-load, and sensor tips for Hong Kong sites.",
+    "heroImage": "/case-media/auto-gold-lobby.webp"
+  },
+  {
+    "slug": "coastal-automatic-door-materials",
+    "publishedAt": "2026-12-01",
+    "categoryZh": "環境與耐用",
+    "categoryEn": "Environment & durability",
+    "titleZh": "沿海及潮濕位置的自動門，材料怎樣選？",
+    "titleEn": "Automatic door materials for coastal and humid locations",
+    "descriptionZh": "香港海旁、離島、將軍澳、港島南區或地庫潮濕入口自動門防鏽選材指南：316 與 304 不鏽鋼、門框飾面、防潮五金與保養重點。",
+    "descriptionEn": "Choosing corrosion-resistant automatic door frames, 316 stainless hardware, floor springs, and operators for Hong Kong waterfront, island, and humid sites.",
+    "heroImage": "/guide-assets/images/automatic-door-selection/framed-shopfront.webp"
+  },
+  {
+    "slug": "automatic-door-after-renovation",
+    "publishedAt": "2026-12-01",
+    "categoryZh": "故障判斷",
+    "categoryEn": "Troubleshooting",
+    "titleZh": "裝修後自動門不順暢？可能被忽略的現場因素",
+    "titleEn": "Automatic door problems after renovation: site factors to check",
+    "descriptionZh": "新裝修鋪頭或寫字樓完工後自動門卡頓、異響或感應異常？拆解裝修粉塵入軌、新鋪地磚高度變化、假天花遮擋與電壓干擾五大原因。",
+    "descriptionEn": "Automatic door scraping, noisy, or misbehaving after shop or office renovation? Five overlooked site factors: dust in tracks, raised floors, ceilings, and wiring.",
+    "heroImage": "/guide-assets/images/automatic-door-selection/operator-and-rail.webp"
+  },
+  {
+    "slug": "automatic-door-enquiry-photos",
+    "publishedAt": "2026-12-01",
+    "categoryZh": "查詢準備",
+    "categoryEn": "Preparing an enquiry",
+    "titleZh": "查詢自動門工程時，應該拍哪些相片？",
+    "titleEn": "Which photos should you send for an automatic door enquiry?",
+    "descriptionZh": "WhatsApp 查詢香港自動門新裝、翻新、維修或換地鉸前，拍哪 4 張相片最快獲得準確初步評估及透明報價方向？一次看懂拍攝清單。",
+    "descriptionEn": "Send four simple floor-level photos on WhatsApp for a fast, free Hong Kong automatic door, floor spring, or repair assessment — no drawings needed.",
+    "heroImage": "/guide-assets/images/automatic-door-selection/framed-shopfront.webp"
+  },
+  {
+    "slug": "automatic-door-repair-video-guide",
+    "publishedAt": "2026-12-01",
+    "categoryZh": "查詢準備",
+    "categoryEn": "Preparing an enquiry",
+    "titleZh": "拍一段甚麼樣的短片，最有助判斷自動門故障？",
+    "titleEn": "How to film an automatic door fault for remote assessment",
+    "descriptionZh": "自動門故障想先遙距免費初步判斷？學會 10 秒安全拍攝技巧：站位、收音、完整開關嘗試與指示燈特寫，助香港維修師傅帶齊合適零件上門。",
+    "descriptionEn": "Learn how to film a safe 10-second phone video with sound for a free Hong Kong automatic door fault check — helping technicians bring the right parts first time.",
+    "heroImage": "/guide-assets/images/automatic-door-selection/operator-and-rail.webp"
   }
 ]

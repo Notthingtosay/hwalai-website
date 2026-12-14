@@ -3,26 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>華麗工程｜香港自動門安裝、維修及玻璃門工程</title>
-    <meta name="description" content="華麗工程提供香港自動門安裝、自動門維修保養、地鉸更換及玻璃門五金工程，歡迎 WhatsApp 或致電 6281 3185 查詢。" />
+    <title>華麗工程 Hwalai Engineering｜香港自動門安裝、維修及玻璃門工程</title>
+    <meta name="description" content="華麗工程 Hwalai Engineering 提供香港自動門安裝、自動門維修保養、地鉸更換及玻璃門五金工程。English &amp; Cantonese WhatsApp support: +852 6281 3185." />
     <link rel="canonical" href="https://hwalai.com/zh-hk/" />
+    <link rel="alternate" hreflang="zh-hk" href="https://hwalai.com/zh-hk/" />
+    <link rel="alternate" hreflang="en-gb" href="https://hwalai.com/en-gb/" />
+    <link rel="alternate" hreflang="x-default" href="https://hwalai.com/zh-hk/" />
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="48x48" href="/site-assets/favicon-48.png">
     <link rel="icon" type="image/png" sizes="96x96" href="/site-assets/favicon.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/site-assets/favicon-192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <script type="application/ld+json" id="hwalai-website">{"@context":"https://schema.org","@type":"WebSite","@id":"https://hwalai.com/#website","url":"https://hwalai.com/","name":"華麗工程","alternateName":["Hwa Lai Engineering","Hwalai Engineering","HWALAI"]}</script>
-    <meta http-equiv="refresh" content="0;url=/zh-hk/" />
+    <script type="application/ld+json" id="hwalai-website">{"@context":"https://schema.org","@type":"WebSite","@id":"https://hwalai.com/#website","url":"https://hwalai.com/","name":"華麗工程","alternateName":["Hwalai Engineering","HWALAI"]}</script>
     <script>
       !function () {
         var l = window.location;
         var local = l.hostname === "127.0.0.1" || l.hostname === "localhost";
-        var target = local ? "/zh-hk/" : "https://hwalai.com/zh-hk/";
+        var saved = "";
+        try { saved = localStorage.getItem("hl_lang") || ""; } catch (e) {}
+        var navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+        var useEn = saved ? saved === "en-gb" : (Boolean(navLang) && navLang.indexOf("zh") !== 0);
+        var dir = useEn ? "/en-gb/" : "/zh-hk/";
+        var target = local ? dir : "https://hwalai.com" + dir;
         l.replace(target + l.search + l.hash);
       }();
     </script>
+    <noscript><meta http-equiv="refresh" content="0;url=/zh-hk/" /></noscript>
   </head>
   <body>
-    <p><a href="/zh-hk/">前往華麗工程網站</a></p>
+    <p><a href="/zh-hk/">前往華麗工程網站（繁體中文）</a> · <a href="/en-gb/">Hwalai Engineering (English)</a></p>
   </body>
 </html>

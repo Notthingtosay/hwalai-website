@@ -120,7 +120,7 @@ export async function generateWithOpenAI({ topic, photos, config, knowledge }) {
   }
 
   const system = [
-    "You are the bilingual technical editor for Hwa Lai Engineering, a Hong Kong automatic-door contractor.",
+    "You are the bilingual technical editor for Hwalai Engineering, a Hong Kong automatic-door contractor.",
     "Return JSON only through the supplied schema. Write one useful Traditional Chinese article and one natural British English adaptation.",
     "Do not use HTML in any field. Do not invent projects, customers, addresses, certifications, law numbers, performance figures or prices.",
     "Use Hong Kong Traditional Chinese vocabulary. Be practical, calm and specific. Avoid generic AI phrasing and excessive marketing language.",
@@ -502,10 +502,10 @@ function localeSettings(locale) {
   } : {
     htmlLang: "en-GB", dir: "en-gb", otherDir: "zh-hk", otherLang: "zh-HK", currentLang: "EN", otherLabel: "繁",
     home: "Home", guides: "Guides", navProducts: "Products & Services", navCases: "Case Studies", navEstimator: "Instant Estimate", navContact: "Contact",
-    prepared: "Prepared by Hwa Lai Engineering", updated: "Updated", minutes: "minute read", contents: "In this guide", faq: "Common questions",
+    prepared: "Prepared by Hwalai Engineering", updated: "Updated", minutes: "minute read", contents: "In this guide", faq: "Common questions",
     ctaButton: "Send photos on WhatsApp", servicesButton: "Explore automatic door services", explore: "Explore", start: "Start here",
-    footerText: "Automatic door design, installation, maintenance and repair support in Hong Kong.", copyright: "© 2026 Hwa Lai Engineering",
-    brand: "Hwa Lai", brandSmall: "ENGINEERING", brandAlt: "Hwa Lai Engineering logo"
+    footerText: "Automatic door design, installation, maintenance and repair support in Hong Kong.", copyright: "© 2026 Hwalai Engineering",
+    brand: "Hwalai", brandSmall: "ENGINEERING", brandAlt: "Hwalai Engineering logo"
   };
 }
 
@@ -564,7 +564,7 @@ export function renderArticlePage({ locale, copy, topic, photos, date, config })
     <script>!function(){var l=window.location,h=l.hostname;if((l.protocol==="http:"&&h!=="127.0.0.1"&&h!=="localhost")||h==="www.hwalai.com"){l.replace("https://hwalai.com"+l.pathname+l.search+l.hash)}}();</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>${escapeHtml(copy.title)}｜${escapeHtml(locale === "zh" ? config.siteNameZh : config.siteNameEn)}</title>
+    <title>${escapeHtml(copy.title)}${locale === "zh" ? "｜" : " | "}${escapeHtml(locale === "zh" ? config.siteNameZh : config.siteNameEn)}</title>
     <meta name="description" content="${escapeHtml(copy.metaDescription)}" />
     <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/site-assets/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/site-assets/favicon.png"><link rel="icon" type="image/png" sizes="192x192" href="/site-assets/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="canonical" href="${canonical}" />
